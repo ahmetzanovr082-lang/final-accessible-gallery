@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Финальный проект: Доступная Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="addTabFocus()">
+
+    <header>
+        <h1>Интерактивная Фотогалерея</h1>
+        <h2>Используйте мышь или клавишу Tab для навигации</h2>
+    </header>
+
+    <main id="main">
+        <div id="image">
+            Наведите курсор на изображение или используйте Tab, чтобы отобразить его здесь
+        </div>
+
+        <div class="preview-container">
+            <img class="preview" 
+                 src="https://picsum.photos/id/101/800/600" 
+                 alt="Вид на горное озеро" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="https://picsum.photos/id/102/800/600" 
+                 alt="Красная иномарка в лесу" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="https://picsum.photos/id/103/800/600" 
+                 alt="Уютный домик в горах" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="https://picsum.photos/id/104/800/600" 
+                 alt="Портрет дикой лисицы" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="https://picsum.photos/id/106/800/600" 
+                 alt="Цветущая сакура" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="https://picsum.photos/id/107/800/600" 
+                 alt="Закат над океаном" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Руслан Ахметжанов. Финальный проект курса JavaScript.</p>
+    </footer>
+
+</body>
+</html>
